@@ -14,6 +14,10 @@ This will be the main content of the PDG Poetry site. Everything from the poets 
     3. Here will contain the citations of sources, and external links.
 * Texts, pictures, vids, and all content will be responsive to fit all screen sizes.
 * Content is linked internally and globally where necessary and appropriate for ease of use.
+* Quotes section of best poems/work
 * User will be able change layout of poets' names, either chronologically, or alphabetically.
 * User can hover over name of poets and see short bio, with picture if available.
 * Administrator(s) can always go back and edit and modify content.
+* Create About Us, Contact Us sections,
+*   
+
