@@ -2,7 +2,7 @@ Requirement Set Name: Home Page Image Carousel
 
 Description:
 
-The PDG Poetry site will feature a responsive image carousel on the home page. This image carousel will be an interactive way for visitors to view the images gallery of famous poets and pictures from classic works of poetry throughout the ages. 
+The PDG Poetry site will feature a responsive image carousel on the home page. This image carousel will be an interactive way for visitors to view the images gallery of Roald Dahl cover art and bio pictures from his classic works of poetry throughout his career in poetry and children's books. 
 
 Requirements:
 
