@@ -6,7 +6,7 @@ This will be the main content of the PDG Poetry site. Everything from the poets 
 
 **Requirements**
 
-* List of poets' names in either alphabetical or chronological order(these will be hyperlinks to page content sections containing the poets information).
+* List of poets'/or JUST ONE POET names in either alphabetical or chronological order(these will be hyperlinks to page content sections containing the poets information).
 * The list above will consist of first and last names, year of birth, and nationality.
 * For each poet info page/section, there will be 3 main sections outlined below: 
     1. Biographies with pictures if available( year they're born, country of residence, where they spent their lives, etc.)
