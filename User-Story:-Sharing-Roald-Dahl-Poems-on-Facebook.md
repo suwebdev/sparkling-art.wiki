@@ -1,6 +1,6 @@
 Story: As a user I want to share Roald Dahl poems that I like on Facebook so that my friends can read them too. 
 
-Estimated Size: ??
+Estimated Size: 2
 
 Acceptance Criteria:
 * A button with the FB icon must be visible on each poem or quote
