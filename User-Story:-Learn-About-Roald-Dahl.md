@@ -1,6 +1,6 @@
 Story: As a user I want to learn about Roald Dahl so that I have a good understanding of who Roald Dahl is, not just as a poet, but as a person too.
 
-Estimated size: 3
+Estimated size: 3 (Thomas) 5 (Marlie)
 
 Acceptance Criteria:
 
