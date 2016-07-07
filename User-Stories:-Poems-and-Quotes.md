@@ -2,7 +2,7 @@ Hey guys! Here are my four User Stories. They might not all be possible, and it 
 
 **As a user, I want a section with clearly labeled poems and quotes so that I can efficiently find the poem that I am looking for.**
 
-Estimated size: 3
+Estimated size: 3 (Jack) 3 (Marlie)
 
 Acceptance Criteria:
 
@@ -19,7 +19,7 @@ At the end of each poem there should be a ‘Previous/Next’ button to make it 
 
 **As a user, I want a section with well-documented quotes from Roald Dahl so that I can quote the author accurately**
 
-Estimated size: 3
+Estimated size: 3 (Jack) 2 (Marlie)
 
 Acceptance Criteria:
 
@@ -34,7 +34,7 @@ Depending on the length of the quote, the formatting should be similar to that o
 
 **As a user, I want to be able to comment on poems and quotes so that I can ask questions or posit theories with other Roald Dahl enthusiasts.**
 
-Estimated size: 2
+Estimated size: 2 (Jack) 3 (Marlie)
 
 Acceptance Criteria:
 
@@ -53,7 +53,7 @@ As I’m not sure if we’re going to have user login and authentication, users 
 
 **As a user, I need to be able to sort poems and quotes by criteria like ‘Most Liked’, ‘Most Recent’, ‘Most Viewed’**
 
-Estimated size: 2
+Estimated size: 2 (Jack) 3 (Marlie)
 
 Acceptance Criteria:
 
