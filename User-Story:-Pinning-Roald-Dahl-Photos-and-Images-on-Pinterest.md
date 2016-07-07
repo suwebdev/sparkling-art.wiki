@@ -1,6 +1,6 @@
 Story: As a user I want to share Roald Dahl photos that I like on Pinterest so that I can bookmark them for later on my pin board.
 
-Estimated Size: 1
+Estimated Size: 2 (Marlie)
 
 Acceptance Criteria:
 
