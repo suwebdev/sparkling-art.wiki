@@ -1,3 +1,5 @@
+Owned by: Thomas K
+
 **As a user I want to be able to view a portrait or pictures of Roald Dahl to be able to know what he looks like **
 
 * Estimated size: 2
