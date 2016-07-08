@@ -1,3 +1,5 @@
+Owned by: Marlie Cross
+
 Requirement Set Name: Home Page Image Carousel 
 
 Description:
