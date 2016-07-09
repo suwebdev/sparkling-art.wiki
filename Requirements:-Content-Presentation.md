@@ -1,4 +1,7 @@
+**Authored by Thomas Kaiaua**
+
 **Requirement Set Name:** Content Presentation
+
 
 **Description:**
 
