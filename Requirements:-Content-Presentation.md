@@ -1,4 +1,4 @@
-**Authored by Thomas Kaiaua**
+Owned by Thomas Kaiaua
 
 **Requirement Set Name:** Content Presentation
 
