@@ -2,7 +2,7 @@ Owned by: Thomas K
 
 **As a user I want to be able to view a portrait or pictures of Roald Dahl to be able to know what he looks like**
 
-* Estimated size: 2
+* Estimated size: 2 (Thomas & Marlie)
 
 * Acceptance Criteria:
 
@@ -16,7 +16,7 @@ Owned by: Thomas K
 
 **As a user, I want to be able to view his accomplishments throughout his professional life**
 
-* Estimated size: 2
+* Estimated size: 2 (Thomas & Marlie)
 
 * Acceptance Criteria:
 
@@ -27,7 +27,7 @@ Owned by: Thomas K
 
 **As a user, I want to be able to at least watch a clip of his work in TV so that I can decide if I want to buy a copy of it**
 
-* Estimated size: 2
+* Estimated size: 2 (Thomas & Marlie)
 
 * Acceptance Criteria:
 
@@ -40,7 +40,7 @@ Owned by: Thomas K
 
 **As a user, I want to know where to view or purchase samples of Roald Dahls' work**
 
-* Estimated size: 2
+* Estimated size: 2 (Thomas & Marlie)
 
 * Acceptance Criteria:
 
