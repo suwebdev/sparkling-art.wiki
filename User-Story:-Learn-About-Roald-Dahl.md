@@ -1,15 +1,18 @@
-Owned by: Thomas K
+Owned by: Thomas Kaiaua.
 
 **As a user I want to be able to view a portrait or pictures of Roald Dahl to be able to know what he looks like**
 
-* Estimated size: 2 (Thomas & Marlie)
+* Estimated size: 3 (Thomas & Marlie)
 
 * Acceptance Criteria:
 
-* A portrait of Roald Dahl should be one he is most recognized by will be main section of "Learn About Roald Dhal". 
+* A portrait of Roald Dahl should be one he is most recognized by will be main section of "Learn About Roald Dahl". 
 * Pictures of RD will appear throughout the "About Roald Dahl" section.
 * The pictures should relate to the section of content with Dahl in it.
 * The User will be able to click on the portrait/pictures to view larger images.
+* There should be a "View More Pictures of RD" link that would take the User to RD's personal site and Wikipedia.
+* There should be a "View Carousel" link that would take the User to the image carousel with RD's pictures.
+
 
 
 
@@ -48,6 +51,7 @@ Owned by: Thomas K
 * The list should be categorized in Books, TV and Screenplays, and Influences(maybe a better category??). 
 * The list categories can collapse and expand when clicked on.
 * There should be buttons either saying "View More RD's Work" or "Purchase RD's Work" that will take the User to his official site or other e-commerce sites at the end of each category in the list.
+
 
 
 
