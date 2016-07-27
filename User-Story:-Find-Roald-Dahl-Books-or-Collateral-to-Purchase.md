@@ -2,7 +2,7 @@
 
 #### As a user, I want to find links to purchase Roald Dahl books from online retailers while visiting the PDG site.
 
-Estimated size: 3 (Afi)
+Estimated size: 8 (Afi)
 
 Acceptance Criteria:
 
@@ -14,7 +14,7 @@ Acceptance Criteria:
 
 #### As a user, I want to find links to purchase items related to Roald Dahl while visiting the PDG site.
 
-Estimated size: 3 (Afi)
+Estimated size: 8 (Afi)
 
 Acceptance Criteria:
 
