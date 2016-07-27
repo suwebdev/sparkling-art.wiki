@@ -2,6 +2,8 @@
 
 #### As a user, I want to read updates from external sources regarding recent activity related to Roald Dahl.
 
+Estimated Size: 5 (Afi)
+
 Acceptance Criteria:
 
 * The site must contain a news feed like section displaying posts and news stories related to Roald Dahl.
@@ -12,6 +14,10 @@ Acceptance Criteria:
 
 
 #### As a user, I want to read posts from site admins related to Roald Dahl.
+
+Estimated Size: 5 (Afi)
+
+Acceptance Criteria:
 
 * Posts by site admins should only contain any combination of headers, paragraph text, embedded photos and video, and hyperlinks.
 * Posts need to be relevant to Roald Dahl in a direct way. 
