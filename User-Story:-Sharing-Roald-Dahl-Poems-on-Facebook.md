@@ -2,7 +2,7 @@ Owned by: Marlie Cross
 
 Story: As a user I want to share Roald Dahl poems that I like on Facebook so that my friends can read them too. 
 
-Estimated Size: 2 (Marlie)
+Estimated Size: 2 (Marlie) 2 (Afi)
 
 Acceptance Criteria:
 * A button with the FB icon must be visible on each poem or quote
